@@ -8,8 +8,11 @@ def native_menu(bank):
     instructions = parse_commands(command,FMT)
     case = next(i for i,c in enumerate(instructions) if c.opcode==0x4800 and c.args==(2,811,5))
     end = next(i for i in range(case+1,len(instructions)) if instructions[i].opcode==0x4800 and instructions[i].args[1]==811)
-    returns = [c for c in instructions[case:end] if c.opcode==5]
-    assert len(returns)==1 and returns[0].args==(158,)
+    # Ver 1.1 also jumps to and from the title's artwork instructions here.
+    # Only the jump back to the native title should return to the shared menu.
+    returns = [c for c in instructions[case:end] if c.opcode==5 and c.args==(158,)]
+    if len(returns)!=1:
+        raise ValueError('Could not identify the native settings return')
     # Redirect only the native settings screen's return. Original branches retain their offsets.
     struct.pack_into('<i',command,returns[0].offset+2,len(command))
     command.extend(op(12,1,0))

@@ -1,0 +1,422 @@
+{
+  "version": "2026.11.30-preview.5",
+  "product": "FairyTale Requiem Korean",
+  "upstream_version": "1.1",
+  "upstream_release_date": "2015-07-24",
+  "upstream_source": "https://www.liar.co.jp/fairy/#download",
+  "readme": "https://www.liar.co.jp/download/fairy/FR_patch_v1_1_readme.txt",
+  "upstream_exe_bytes": 8889893,
+  "upstream_exe_md5": "6b6c7d87c2e2901e9dc25d6d164d3eff",
+  "translator_model": "Codex internal",
+  "translation_scope": "Korean changes for the official 1.1 text only",
+  "input_counts": {
+    "scenario": 35,
+    "art": 37,
+    "sound": 2,
+    "icon": 1
+  },
+  "output_sha256": {
+    "grpo.xfl": "10411a1057d3d668f7fb2ce085d5bb9f5947c62e9dcf14004bfd828f667c6745",
+    "grpo_bu0.xfl": "c1ebafd9c929fa3c68f2ab7e9dcc2f917192088a51dc6693a284045700c5c0e3",
+    "grpo_bu1.xfl": "729cefd6ef6442b0de3f11f0f711c30aecdb0a88e80f0e92968a8396ad15ff49",
+    "grpo_cu.xfl": "304576778cbb45ccfc7bbfd7317c4310ac91eaf952c26c33faee7295a23cdc69",
+    "grpo_ex.xfl": "282a4dff56d6af733516f1385a2ca316185d6a5f50530a58c7aa996d830130c9",
+    "L36.ico": "381d9505cb7ca458092c075516b1ae8907ba2c75d1f91de2903233079f03d2e0",
+    "scr.xfl": "5c77299bea7e942a541a9404954eeab35fcaba63e2036934ed890e823fdad178",
+    "wav.xfl": "c263767af1d7e4373b992c581afa5fa8f044b5229784f94d89808d768b2f4ffd"
+  },
+  "entries_compared_per_archive": {
+    "grpo.xfl": 17,
+    "grpo_bu0.xfl": 599,
+    "grpo_bu1.xfl": 599,
+    "grpo_cu.xfl": 96,
+    "grpo_ex.xfl": 954,
+    "scr.xfl": 302,
+    "wav.xfl": 455
+  },
+  "total_entries_compared": 3022,
+  "text_layout": {
+    "scripts": 31,
+    "pages": 4308,
+    "maximum_rows": 3,
+    "unknown_controls": 0,
+    "overflows": 0
+  },
+  "decoded_art": {
+    "grpo/9001.wcg": [
+      100,
+      24
+    ],
+    "grpo_bu0/0200.wcg": [
+      464,
+      1020
+    ],
+    "grpo_bu0/0214.wcg": [
+      464,
+      720
+    ],
+    "grpo_bu0/0251.wcg": [
+      464,
+      720
+    ],
+    "grpo_bu0/0252.wcg": [
+      464,
+      720
+    ],
+    "grpo_bu0/0253.wcg": [
+      464,
+      720
+    ],
+    "grpo_bu0/0254.wcg": [
+      464,
+      720
+    ],
+    "grpo_bu0/0255.wcg": [
+      464,
+      720
+    ],
+    "grpo_bu0/0256.wcg": [
+      464,
+      720
+    ],
+    "grpo_bu0/0257.wcg": [
+      464,
+      720
+    ],
+    "grpo_bu0/0258.wcg": [
+      464,
+      720
+    ],
+    "grpo_bu0/0259.wcg": [
+      464,
+      720
+    ],
+    "grpo_bu0/0264.wcg": [
+      464,
+      720
+    ],
+    "grpo_bu0/5700.wcg": [
+      604,
+      1020
+    ],
+    "grpo_bu0/5800.wcg": [
+      604,
+      1020
+    ],
+    "grpo_bu0/5900.wcg": [
+      604,
+      1020
+    ],
+    "grpo_bu1/0200.wcg": [
+      594,
+      1020
+    ],
+    "grpo_bu1/0214.wcg": [
+      594,
+      720
+    ],
+    "grpo_bu1/0251.wcg": [
+      594,
+      720
+    ],
+    "grpo_bu1/0252.wcg": [
+      594,
+      720
+    ],
+    "grpo_bu1/0253.wcg": [
+      594,
+      720
+    ],
+    "grpo_bu1/0254.wcg": [
+      594,
+      720
+    ],
+    "grpo_bu1/0255.wcg": [
+      594,
+      720
+    ],
+    "grpo_bu1/0256.wcg": [
+      594,
+      720
+    ],
+    "grpo_bu1/0257.wcg": [
+      594,
+      720
+    ],
+    "grpo_bu1/0258.wcg": [
+      594,
+      720
+    ],
+    "grpo_bu1/0259.wcg": [
+      594,
+      720
+    ],
+    "grpo_bu1/0264.wcg": [
+      594,
+      720
+    ],
+    "grpo_bu1/5700.wcg": [
+      670,
+      1020
+    ],
+    "grpo_bu1/5800.wcg": [
+      670,
+      1020
+    ],
+    "grpo_bu1/5900.wcg": [
+      670,
+      1020
+    ],
+    "grpo_cu/5791.wcg": [
+      1280,
+      720
+    ],
+    "grpo_cu/5801.wcg": [
+      1280,
+      720
+    ],
+    "grpo_ex/2203.wcg": [
+      390,
+      40
+    ],
+    "grpo_ex/2909.wcg": [
+      390,
+      40
+    ],
+    "grpo_ex/3203.wcg": [
+      390,
+      40
+    ],
+    "grpo_ex/3909.wcg": [
+      390,
+      40
+    ]
+  },
+  "decoded_sound": {
+    "wav/4160.wav": {
+      "channels": 1,
+      "sample_rate": 22050,
+      "samples": 530432,
+      "pcm_sha256": "3eb283ecb51b8fe1944b00366a137bdc4da8e753c735d49afea10aa71ca155d9"
+    },
+    "wav/4857.wav": {
+      "channels": 2,
+      "sample_rate": 44100,
+      "samples": 13280,
+      "pcm_sha256": "348ed9e69e9ec610566692fee10cb75b562ac6f05906dbad63db95999845ea44"
+    }
+  },
+  "verified_icon_sizes": [
+    [
+      128,
+      128
+    ]
+  ],
+  "native_version_marker": {
+    "location": [
+      1174,
+      690
+    ],
+    "canvas": [
+      1280,
+      720
+    ],
+    "all_opaque_sprite_pixels_matched": 369
+  },
+  "native_runs": [
+    {
+      "mode": "no-library",
+      "exe_sha256": "926ec80d3b361a6a29e73e08a28e6c815ce1e0868364d1f87a0f03a36b6d18d1",
+      "exited_normally": true,
+      "save_sha256": "66e13bf0c4d869b6500a73489dea640282e03def253140b6b7e042d083886368",
+      "selected_events": [],
+      "steam_init": "not_applicable_retail_disc",
+      "private_desktop": true,
+      "native_choice": {
+        "pc": 8582,
+        "count": 1,
+        "flags_before": {
+          "814": 0,
+          "1413": 0,
+          "7163": 0,
+          "6212": 0
+        },
+        "loaded_slot": 6,
+        "result_value": 1,
+        "continuation_pc": 8670
+      }
+    },
+    {
+      "mode": "library",
+      "exe_sha256": "184b243ea57a39576c56660c7ef71e114393859c03b4b5bc07a287f404c679e7",
+      "exited_normally": true,
+      "save_sha256": "3ff37206e153b68c124ee060e5e29883fbdc4ceec2956831c6c18c058dbbca77",
+      "selected_events": [
+        1809,
+        1412,
+        1411,
+        1413,
+        1410,
+        1414,
+        1416
+      ],
+      "steam_init": "not_applicable_retail_disc",
+      "private_desktop": true,
+      "native_choice": {
+        "pc": 8470,
+        "count": 2,
+        "flags_before": {
+          "814": 0,
+          "1413": 1,
+          "7163": 1,
+          "6212": 0
+        },
+        "loaded_slot": 1,
+        "result_value": 2,
+        "continuation_pc": 9586
+      }
+    },
+    {
+      "mode": "day4",
+      "exe_sha256": "926ec80d3b361a6a29e73e08a28e6c815ce1e0868364d1f87a0f03a36b6d18d1",
+      "exited_normally": true,
+      "save_sha256": "c9c2717f9579f69553fdc81682e83a2b7c95f98699276a4de2dec2aa087bffaf",
+      "selected_events": [
+        1401,
+        1404,
+        1403,
+        1406,
+        1905
+      ],
+      "steam_init": "not_applicable_retail_disc",
+      "private_desktop": true,
+      "map_1404_returned": true,
+      "relaxed_event": {
+        "scene": 1905,
+        "day": 5,
+        "period": 2,
+        "before": {
+          "1905": 0,
+          "7412": 0
+        },
+        "after": 1
+      }
+    }
+  ],
+  "native_scenario_runs_passed": 3,
+  "test_fixture_setup": "The initial isolated unified fixture omitted its .exe.config and the home screen did not open. Retried with its packaged config. The production builder includes the file.",
+  "reused_evidence": "Unchanged paths and earlier full ending tests retain their previous evidence. The full game was not replayed on preview 5.",
+  "delta_decode_checks": {
+    "grpo.xfl": 2,
+    "grpo_bu0.xfl": 1,
+    "grpo_bu1.xfl": 1,
+    "grpo_cu.xfl": 2,
+    "grpo_ex.xfl": 2,
+    "scr.xfl": 4,
+    "wav.xfl": 1
+  },
+  "installations": {
+    "bridge": {
+      "passed": true,
+      "version": "2026.11.30-preview.5",
+      "mode": "bridge",
+      "exe": "packaged Python 3.11 entry point",
+      "work_count": 1,
+      "rechecked_outputs": [
+        "L36.ico",
+        "grpo.xfl",
+        "grpo_bu0.xfl",
+        "grpo_bu1.xfl",
+        "grpo_cu.xfl",
+        "grpo_ex.xfl",
+        "scr.xfl",
+        "wav.xfl"
+      ],
+      "requiem_files": 45,
+      "requiem_source_states": {
+        "korean": 37,
+        "previous-korean": 4,
+        "original": 3,
+        "missing": 1
+      },
+      "seconds": 307.08,
+      "starting_scripts": 2
+    },
+    "standalone": {
+      "passed": true,
+      "version": "2026.11.30-preview.5",
+      "mode": "standalone",
+      "exe": "packaged Python 3.11 entry point",
+      "work_count": 1,
+      "rechecked_outputs": [
+        "L36.ico",
+        "grpo.xfl",
+        "grpo_bu0.xfl",
+        "grpo_bu1.xfl",
+        "grpo_cu.xfl",
+        "grpo_ex.xfl",
+        "scr.xfl",
+        "wav.xfl"
+      ],
+      "requiem_files": 46,
+      "requiem_source_states": {
+        "korean": 11,
+        "missing": 21,
+        "original": 14
+      },
+      "seconds": 76.7
+    },
+    "story": {
+      "passed": true,
+      "version": "2026.11.30-preview.5",
+      "mode": "story",
+      "exe": "packaged Python 3.11 entry point",
+      "work_count": 3,
+      "rechecked_outputs": [
+        "L36.ico",
+        "grpo.xfl",
+        "grpo_bu0.xfl",
+        "grpo_bu1.xfl",
+        "grpo_cu.xfl",
+        "grpo_ex.xfl",
+        "scr.xfl",
+        "wav.xfl"
+      ],
+      "requiem_files": 45,
+      "requiem_source_states": {
+        "korean": 34,
+        "previous-korean": 6,
+        "original": 3,
+        "missing": 2
+      },
+      "seconds": 116.03,
+      "starting_scripts": 3,
+      "gallery": "reused-exact-verified-files"
+    }
+  },
+  "microsoft_defender": {
+    "engine_platform": "4.18.26100.4-0",
+    "scope": "all three final uncompressed installer packages",
+    "detections": 0
+  },
+  "zips": [
+    {
+      "name": "Fairytale_Collection_Builder_20261130_preview5.zip",
+      "size": 1370257949,
+      "sha256": "1c6b1cc7a9c33f51496b3987c4db40b0423a95637bf44a05f917ec05daa48e8c",
+      "checked_members": 262
+    },
+    {
+      "name": "Fairytale_Requiem_Korean_Patch_20261130_preview5.zip",
+      "size": 355730658,
+      "sha256": "dfe3be1a39b6164b88ecfe4feccc5eace3ea8185e8377282d9cc73b2097bcb6f",
+      "checked_members": 91
+    },
+    {
+      "name": "Fairytale_Story_Collection_Builder_20261130_preview5.zip",
+      "size": 1076164079,
+      "sha256": "6734f55d9804fc0585a58fe9ced1b5f3ca6b8a52c8faa974590a9d670a8db5e2",
+      "checked_members": 266
+    }
+  ]
+}

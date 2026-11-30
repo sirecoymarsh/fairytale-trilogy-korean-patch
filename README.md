@@ -4,7 +4,7 @@
 
 ## 다운로드
 
-**레퀴엠과 두 통합판 제작기는 [2026.11.28 콘텐츠 개방 수정판(미리보기 4)](https://github.com/sirecoymarsh/fairytale-trilogy-korean-patch/releases/tag/content-unlock-preview-2026.11.28)**을 받으세요. 레퀴엠에 모든 콘텐츠 해방·해방 취소·감상 기록 초기화·되돌리기를 추가했습니다. CG 219차분, 회상229개, 음악·영상·특전을 지원하며 진행·저장 슬롯·설정은 보존합니다. 시스템 문구·글꼴·시나리오 진행 수정도 포함합니다.
+**레퀴엠과 두 통합판 제작기는 [공식 Ver 1.1 반영 미리보기 5](https://github.com/sirecoymarsh/fairytale-trilogy-korean-patch/releases/tag/requiem-official-v11-2026.11.30)를 받으세요.** 오데트·오딜 루트의 지도와 선택지, 이벤트 출현 조건, 문장, 인물 채색, 컷인과 효과음을 반영했습니다. 이전 한국어판의 감상 기록 개방과 되돌리기도 들어 있습니다. [변경 내용](releases/requiem-official-v11-20261130.md) · [검증 기록](releases/verification-requiem-v11-20261130.json)
 
 앙코르·심포니 개별판과 홍보 영상은 [2026.11.26 미리보기 릴리스](https://github.com/sirecoymarsh/fairytale-trilogy-korean-patch/releases/tag/patches-preview-2026.11.26)에 있습니다. `Code → Download ZIP`은 소스 자료입니다. 새 통합 제작기는 지원 원본과 앞선 레퀴엠 한국어 패치에서 업데이트할 수 있습니다.
 
@@ -47,7 +47,7 @@
 | 대상 | 확인한 범위 |
 |---|---|
 | 공통 한국어 패치 | 원본→한국어 파일 84개 해시 검증, 세 작품 첫 장면·복귀 기록 재사용 |
-| 개별 설치기 | 세 작품 GUI 설치·첫 장면·정상 종료 확인. 레퀴엠 수정판은 동봉 Python으로 기존 한국어판 업데이트와 출력 45개 해시 확인 |
+| 개별 설치기 | 세 작품 GUI 설치·첫 장면·정상 종료 확인. 레퀴엠 미리보기 5는 일본어 원판에서 46개 설치 항목을 검증 |
 | 주요 루트 | 레퀴엠 12/12 엔딩, 앙코르 6/6 에피소드, 심포니 2/2 엔딩과 타이틀 복귀. 공통 구간·분기 세이브 재사용; 레퀴엠 수정 구간 재확인 |
 | 브릿지 | 세 작품 원본부터 제작, 다른 드라이브 경로에서 시작·복귀, 선택 세이브 복사, 설치 조합 8가지·감상실 32개 경로 |
 | 이야기 모음 | 한 게임 프로세스에서 세 작품 첫 장면·복귀, 앙코르 저장·불러오기, 설정·취소 후 메인 복귀, 선택 세이브, 이동 후 실행·정상 종료 |
@@ -78,6 +78,6 @@ Windows 10/11 64비트와 .NET Framework 4.8 이상이 필요하며, 두 통합�
 
 오역·문장 잘림·실행 문제는 [Issues](https://github.com/sirecoymarsh/fairytale-trilogy-korean-patch/issues)에 작품명, 사용한 패키지, 장면과 재현 순서를 함께 남겨 주세요.
 
-최신 시스템 문구 수정판: [변경 내용](releases/requiem-system-ui-20261128.md) · [검증 기록](releases/verification-requiem-ui-20261128.json). 기존 엔딩 도달 기록은 재사용했으며 이번 재검증은 변경된 확인창·글꼴 표시·설치 결과에 한정합니다.
+시스템 문구 수정 이력: [변경 내용](releases/requiem-system-ui-20261128.md) · [검증 기록](releases/verification-requiem-ui-20261128.json). 기존 엔딩 도달 기록은 재사용했으며 이번 재검증은 변경된 확인창·글꼴 표시·설치 결과에 한정합니다.
 
-최신 개방 기능: [변경 내용](releases/requiem-content-options-20261128.md) · [검증 기록](releases/verification-content-options-20261128.json). 설정의 감상 기록에서 사용하며, 기본값은 개방 꺼짐입니다.
+감상 기록 기능: [변경 내용](releases/requiem-content-options-20261128.md) · [검증 기록](releases/verification-content-options-20261128.json). 설정의 감상 기록에서 사용하며, 기본값은 개방 꺼짐입니다.

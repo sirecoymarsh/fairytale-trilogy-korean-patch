@@ -48,12 +48,15 @@ def execute(args):
 
 def decode(tool,source,patch,target,window,tmp):
     with tempfile.TemporaryDirectory(prefix='delta-',dir=tmp) as folder:
-        alias=Path(folder)/'source.bin'
-        try: os.link(source,alias)
-        except OSError: shutil.copyfile(source,alias)
-        with patch.open('rb') as inp,target.open('wb') as out:
-            p=subprocess.run([str(tool),'-d','-c','-B',str(window),'-s','source.bin'],stdin=inp,stdout=out,stderr=subprocess.PIPE,cwd=folder,creationflags=subprocess.CREATE_NO_WINDOW)
+        folder = Path(folder)
+        for original, name in ((source, 'source.bin'), (patch, 'patch.vcdiff')):
+            try: os.link(original, folder/name)
+            except OSError: shutil.copyfile(original, folder/name)
+        p = subprocess.run([str(tool), '-d', '-B', str(window), '-s', 'source.bin',
+                            'patch.vcdiff', 'target.bin'], cwd=folder, capture_output=True,
+                           creationflags=subprocess.CREATE_NO_WINDOW)
         if p.returncode: raise RuntimeError('패치를 적용하지 못했어요: '+source.name+'\n'+p.stderr.decode('utf-8','replace')[-1000:])
+        os.replace(folder/'target.bin', target)
 
 def running(executable):
     # Compare full executable paths. Unrelated same-named processes are ignored.
